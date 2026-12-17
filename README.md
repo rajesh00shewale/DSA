@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/rajesh00shewale/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/rajesh00shewale/DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rajesh00shewale/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1929-concatenation-of-array](https://github.com/rajesh00shewale/DSA/tree/master/1929-concatenation-of-array) |
 | [3731-find-missing-elements](https://github.com/rajesh00shewale/DSA/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
@@ -86,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/rajesh00shewale/DSA/tree/master/0231-power-of-two) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/rajesh00shewale/DSA/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
