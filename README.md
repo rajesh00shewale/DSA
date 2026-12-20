@@ -65,11 +65,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/rajesh00shewale/DSA/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/rajesh00shewale/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/rajesh00shewale/DSA/tree/master/0242-valid-anagram) |
 | [3731-find-missing-elements](https://github.com/rajesh00shewale/DSA/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/rajesh00shewale/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/rajesh00shewale/DSA/tree/master/0242-valid-anagram) |
 | [3731-find-missing-elements](https://github.com/rajesh00shewale/DSA/tree/master/3731-find-missing-elements) |
 ## Enumeration
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/rajesh00shewale/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/rajesh00shewale/DSA/tree/master/0344-reverse-string) |
 ## Bit Manipulation
 |  |
