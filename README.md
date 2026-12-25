@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rajesh00shewale/DSA/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/rajesh00shewale/DSA/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/rajesh00shewale/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/rajesh00shewale/DSA/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/rajesh00shewale/DSA/tree/master/0075-sort-colors) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/rajesh00shewale/DSA/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/rajesh00shewale/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/rajesh00shewale/DSA/tree/master/0344-reverse-string) |
 ## Bit Manipulation
@@ -96,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/rajesh00shewale/DSA/tree/master/1929-concatenation-of-array) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/rajesh00shewale/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
